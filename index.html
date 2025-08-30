@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda - Portofolio Perusahaan</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+  
+  <!-- HEADER -->
+  <header class="main-header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="https://th.bing.com/th/id/OIP.4HIZVQIlesM2FLPh4JGdUAHaHa?w=209&h=209&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" 
+             alt="Portofolio Perusahaan" class="logo-img">
+      </a>
+      <button class="hamburger-menu" aria-label="Buka Menu Navigasi">
+        <i class="fas fa-bars"></i>
+      </button>
+
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="profile.html">Our Profile</a></li>
+          <li><a href="portfolio.html">Portofolio</a></li>
+          <li><a href="messages.html">Message Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+    <!-- HERO -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-content">
+          <h1 class="hero-title">Solusi Teknologi Inovatif untuk Bisnis Anda</h1>
+          <p class="hero-subtitle">Kami adalah mitra terpercaya Anda dalam mencapai tujuan digital.</p>
+          <a href="portfolio.html" class="cta-button">Lihat Portofolio Kami</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about-section">
+      <div class="container">
+        <h2 class="section-title">Tentang Kami</h2>
+        <p class="section-subtitle">Kami adalah tim profesional yang bersemangat dalam menciptakan solusi teknologi canggih.</p>
+        
+        <div class="about-grid">
+          <div class="about-image-container">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.PA_p0iS-ODWv2dmcnmMFywHaFA?w=1920&h=1300&rs=1&pid=ImgDetMain&o=7&rm=3" 
+                 alt="Tim profesional yang sedang berdiskusi" class="main-about-image">
+          </div>
+          <div class="about-content">
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fas fa-lightbulb"></i></div>
+              <div class="feature-text">
+                <h3>Inovasi Tanpa Batas</h3>
+                <p>Kami terus mendorong batasan untuk menciptakan solusi yang unik dan relevan. Kami membantu bisnis Anda beradaptasi dengan lanskap digital yang terus berubah.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fas fa-handshake"></i></div>
+              <div class="feature-text">
+                <h3>Kemitraan yang Kuat</h3>
+                <p>Kami melihat setiap klien sebagai mitra. Kami bekerja sama erat untuk memastikan setiap proyek tidak hanya memenuhi, tetapi juga melampaui harapan.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fas fa-users-cog"></i></div>
+              <div class="feature-text">
+                <h3>Tim Ahli Berdedikasi</h3>
+                <p>Tim kami terdiri dari para ahli di bidangnya, yang selalu bersemangat untuk menghadapi tantangan dan memberikan hasil terbaik untuk Anda.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISI & MISI -->
+    <section class="vm-section">
+      <div class="container">
+        <h2 class="section-title">Visi & Misi</h2>
+        <div class="vm-card-container">
+          <div class="vm-card">
+            <h3>Visi</h3>
+            <p>Menjadi pemimpin global dalam industri teknologi dengan menyediakan layanan dan produk terbaik yang memberdayakan setiap bisnis.</p>
+          </div>
+          <div class="vm-card">
+            <h3>Misi</h3>
+            <ul>
+              <li>Mengembangkan produk mutakhir yang relevan dengan kebutuhan pasar.</li>
+              <li>Membangun budaya kerja kolaboratif yang mendorong inovasi.</li>
+              <li>Memberikan kepuasan pelanggan melalui layanan yang unggul.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORM PESAN -->
+    <section class="message-section">
+      <div class="container">
+        <h2 class="section-title">Hubungi Kami</h2>
+        <p class="section-subtitle">Punya pertanyaan atau ingin berkolaborasi? Kirimkan pesan Anda.</p>
+        
+        <div class="form-grid">
+          <!-- FORM -->
+          <form id="message-form">
+            <div class="form-group">
+              <label for="name">Nama Lengkap:</label>
+              <input type="text" id="name" name="name" required placeholder="Masukkan nama Anda">
+            </div>
+            <div class="form-group">
+              <label for="email">Alamat Email:</label>
+              <input type="email" id="email" name="email" required placeholder="Masukkan email Anda">
+            </div>
+            <div class="form-group">
+              <label for="dob">Tanggal Lahir:</label>
+              <input type="date" id="dob" name="dob" required>
+            </div>
+            <div class="form-group">
+              <label for="gender">Jenis Kelamin:</label>
+              <select id="gender" name="gender" required>
+                <option value="">Pilih</option>
+                <option value="Laki-laki">Laki-laki</option>
+                <option value="Perempuan">Perempuan</option>
+                <option value="Lainnya">Lainnya</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Pesan Anda:</label>
+              <textarea id="message" name="message" rows="5" required placeholder="Tulis pesan Anda di sini..."></textarea>
+            </div>
+            <button type="submit" class="submit-button">Kirim Pesan</button>
+          </form>
+
+          <!-- DISPLAY PESAN -->
+          <div class="submitted-messages">
+            <h3>Pesan:</h3>
+            <div id="message-display">
+              <p id="no-message-text" style="text-align:center;">Belum ada pesan yang terkirim.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="main-footer">
+    <div class="container">
+      <p>&copy; 2025 Website Portofolio. by Hafidz Al Hikam.</p>
+    </div>
+  </footer>
+
+  <script src="js/scripts.js"></script>
+</body>
+</html>
